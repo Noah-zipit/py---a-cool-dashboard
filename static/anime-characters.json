@@ -1,0 +1,87 @@
+ 
+[
+  {
+    "id": "1",
+    "name": "Naruto Uzumaki",
+    "anime": "Naruto",
+    "traits": ["determined", "optimistic", "loyal", "energetic", "stubborn"],
+    "description": "A hyperactive ninja who dreams of becoming the leader of his village. Never gives up despite the odds."
+  },
+  {
+    "id": "2",
+    "name": "Levi Ackerman",
+    "anime": "Attack on Titan",
+    "traits": ["disciplined", "calculating", "blunt", "skilled", "perfectionist"],
+    "description": "A cool-headed, elite soldier known for his cleanliness and exceptional combat skills."
+  },
+  {
+    "id": "3",
+    "name": "Shinobu Kocho",
+    "anime": "Demon Slayer",
+    "traits": ["intelligent", "direct", "analytical", "skilled", "vengeful"],
+    "description": "A calm and collected demon slayer who specializes in poison. Her speech is soft but her words cut deep."
+  },
+  {
+    "id": "4",
+    "name": "Shikamaru Nara",
+    "anime": "Naruto",
+    "traits": ["intelligent", "lazy", "strategic", "loyal", "rational"],
+    "description": "A genius strategist who finds most things troublesome but will protect his friends at all costs."
+  },
+  {
+    "id": "5",
+    "name": "Spike Spiegel",
+    "anime": "Cowboy Bebop",
+    "traits": ["laid-back", "skilled", "sardonic", "philosophical", "haunted"],
+    "description": "A former hitman with a dark past, now a bounty hunter who approaches life with cool detachment."
+  },
+  {
+    "id": "6",
+    "name": "Mikasa Ackerman",
+    "anime": "Attack on Titan",
+    "traits": ["protective", "skilled", "loyal", "disciplined", "determined"],
+    "description": "An exceptionally skilled soldier who would do anything to protect Eren."
+  },
+  {
+    "id": "7",
+    "name": "Saitama",
+    "anime": "One Punch Man",
+    "traits": ["apathetic", "powerful", "simple", "honest", "humble"],
+    "description": "The strongest hero who defeated all his enemies with one punch, leading to an existential boredom."
+  },
+  {
+    "id": "8",
+    "name": "Ochako Uraraka",
+    "anime": "My Hero Academia",
+    "traits": ["optimistic", "determined", "kind", "hardworking", "empathetic"],
+    "description": "A gravity-manipulating hero-in-training who strives to help her parents financially."
+  },
+  {
+    "id": "9",
+    "name": "L Lawliet",
+    "anime": "Death Note",
+    "traits": ["genius", "eccentric", "calculating", "observant", "intuitive"],
+    "description": "A brilliant detective with unusual habits and mannerisms who uses his exceptional deductive abilities to solve cases."
+  },
+  {
+    "id": "10",
+    "name": "Gojo Satoru",
+    "anime": "Jujutsu Kaisen",
+    "traits": ["confident", "powerful", "playful", "intelligent", "carefree"],
+    "description": "The strongest jujutsu sorcerer who combines immense power with a laid-back attitude and enjoys teasing his students."
+  },
+  {
+    "id": "11",
+    "name": "Rei Ayanami",
+    "anime": "Neon Genesis Evangelion",
+    "traits": ["quiet", "obedient", "mysterious", "detached", "emotionless"],
+    "description": "A enigmatic pilot with a mysterious past who struggles to connect with others and understand her own emotions."
+  },
+  {
+    "id": "12",
+    "name": "Edward Elric",
+    "anime": "Fullmetal Alchemist",
+    "traits": ["determined", "short-tempered", "intelligent", "protective", "principled"],
+    "description": "A young alchemical prodigy who embarks on a journey to restore his brother's body, driven by guilt and determination."
+  }
+]
